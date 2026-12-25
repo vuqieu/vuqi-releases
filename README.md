@@ -16,6 +16,8 @@ vuQi. macht Bildschirminhalte und Ideen sichtbar. Zeige direkt, was du meinst �
 - **snapvu:** Aufnahmen sammeln, per Rechtsklick verwalten, ohne gehaltene Strg-Taste auswählen, mit Enter oder Strg+C kombiniert kopieren, groß ansehen und in vucut weiterbearbeiten.
 - **Einfach weitergeben:** Bilder über die Zwischenablage in passende Anwendungen einfügen oder lokal speichern.
 
+Ab 1.4.3 zeigt dir die Werkzeugleiste vor einer Mehrfachaufnahme, dass Bild 1 in die Zwischenablage kommt und ob alle Bilder im Verlauf gespeichert werden. Scheitert nur das Speichern, erfährst du, dass du das erste Bild trotzdem einfügen kannst.
+
 Deutsch und Englisch sowie helle, dunkle und automatische Darstellung sind enthalten. Die Anwendung ist kostenlos für private und berufliche Nutzung.
 
 ## Voraussetzungen und Installation
@@ -33,6 +35,8 @@ Der Installer ist derzeit **nicht digital signiert**. Prüfe die Downloadquelle 
 vuQi. verarbeitet Screenshots und Skizzen lokal. Es gibt keine Telemetrie und keinen automatischen Upload von Bildinhalten an KI-Dienste. Du entscheidest selbst, welche Bilder du teilst. Andere Anwendungen sowie eine von dir aktivierte Zwischenablage- oder Ordnersynchronisierung können eigene Datenübertragungen auslösen.
 
 Bei aktivierter automatischer Updateprüfung sucht vuQi. beim Start höchstens einmal in 24 Stunden auf GitHub nach einer neueren stabilen Version. Du kannst die Prüfung jederzeit ausschalten oder manuell auslösen. Bei einem verfügbaren Update kann vuQi. auch den Versionsverlauf abrufen. GitHub erhält dabei technische Daten wie deine IP-Adresse und die Programmversion. Bei der Updateprüfung werden keine Screenshots oder persönlichen Einstellungen an GitHub gesendet.
+
+Kann vuQi. deine Einstellungen nicht zuverlässig laden, pausieren ab 1.4.3 das automatische Speichern und die automatische Updateprüfung. Du kannst Aufnahmen weiterhin in die Zwischenablage kopieren.
 
 Download und Installation beginnen nur auf deinen Wunsch. Ab 1.1.0 zeigt vuQi. die Neuerungen vor der Installation an und startet nach einem erfolgreichen Update automatisch. Ab 1.4.2 zeigt dir der Assistent, ob vuQi. noch startet oder bereits im Hintergrund läuft. Die Funktionsübersicht, Lizenzbedingungen und Drittanbieterhinweise sind in dieser Version auch offline verfügbar.
 
