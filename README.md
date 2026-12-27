@@ -34,7 +34,7 @@ Der Installer ist derzeit **nicht digital signiert**. Prüfe die Downloadquelle 
 
 vuQi. verarbeitet Screenshots und Skizzen lokal. Es gibt keine Telemetrie und keinen automatischen Upload von Bildinhalten an KI-Dienste. Du entscheidest selbst, welche Bilder du teilst. Andere Anwendungen sowie eine von dir aktivierte Zwischenablage- oder Ordnersynchronisierung können eigene Datenübertragungen auslösen.
 
-Bei aktivierter automatischer Updateprüfung sucht vuQi. beim Start höchstens einmal in 24 Stunden auf GitHub nach einer neueren stabilen Version. Du kannst die Prüfung jederzeit ausschalten oder manuell auslösen. Bei einem verfügbaren Update kann vuQi. auch den Versionsverlauf abrufen. GitHub erhält dabei technische Daten wie deine IP-Adresse und die Programmversion. Bei der Updateprüfung werden keine Screenshots oder persönlichen Einstellungen an GitHub gesendet.
+Bei aktivierter automatischer Updateprüfung sucht vuQi. beim Start höchstens einmal in 24 Stunden auf GitHub nach einer neueren stabilen Version. Ab 1.4.4 gilt diese Frist auch im laufenden Betrieb. Nach dem Aufwachen wartet vuQi. kurz und sucht nur, wenn die nächste Prüfung fällig ist. Du kannst die Prüfung jederzeit ausschalten oder manuell auslösen. Bei einem verfügbaren Update kann vuQi. auch den Versionsverlauf abrufen. GitHub erhält dabei technische Daten wie deine IP-Adresse und die Programmversion. Bei der Updateprüfung werden keine Screenshots oder persönlichen Einstellungen an GitHub gesendet.
 
 Kann vuQi. deine Einstellungen nicht zuverlässig laden, pausieren ab 1.4.3 das automatische Speichern und die automatische Updateprüfung. Du kannst Aufnahmen weiterhin in die Zwischenablage kopieren.
 
